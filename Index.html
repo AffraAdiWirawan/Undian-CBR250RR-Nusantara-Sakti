@@ -62,16 +62,10 @@
       animation: fadeSlideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-
     @keyframes fadeSlideIn {
       from { opacity: 0; transform: translateY(14px) scale(0.99); }
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
-
-
-
-
-
 
     @keyframes pulseGlow {
       0%, 100% { box-shadow: 0 0 20px rgba(228, 5, 33, 0.45), 0 0 0 0 rgba(228, 5, 33, 0.35); }
@@ -80,11 +74,6 @@
     .btn-mulai {
       animation: pulseGlow 2.4s infinite;
     }
-
-
-
-
-
 
     @keyframes floatBike {
       0%, 100% { transform: translateY(0px); }
@@ -130,9 +119,6 @@
     ::-webkit-scrollbar-thumb { background: #33333b; border-radius: 9999px; }
     ::-webkit-scrollbar-thumb:hover { background: #e40521; }
 
-
-
-
     .racing-stripe {
       background: linear-gradient(115deg, transparent 0%, transparent 45%, rgba(228,5,33,0.16) 45%, rgba(228,5,33,0.16) 55%, transparent 55%, transparent 60%, rgba(245,184,46,0.1) 60%, rgba(245,184,46,0.1) 63%, transparent 63%);
     }
@@ -142,10 +128,6 @@
 
   <canvas id="confettiCanvas" class="fixed inset-0 pointer-events-none z-50 w-full h-full"></canvas>
   <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full px-4 sm:px-0 pointer-events-none"></div>
-
-
-
-
 
   <!-- Modal Pengumuman Pemenang -->
   <div id="winnerModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
@@ -206,13 +188,6 @@
 
   <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
 
-
-
-
-
-
-
-
     <!-- 1. HERO VIEW (DIPERBAIKI DENGAN GAMBAR CBR250RR LOKAL) -->
     <section id="viewHero" class="view-panel">
       <div class="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-carbon-900 via-carbon-950 to-black shadow-2xl racing-stripe p-6 sm:p-10 lg:p-12">
@@ -235,9 +210,6 @@
             <p class="mt-4 text-sm sm:text-base text-zinc-300 max-w-xl mx-auto lg:mx-0 leading-relaxed">
               Undian balap lintasan <strong class="text-white">Racing Track Showdown</strong> dari <strong class="text-white">PT. Nusantara Sakti Group</strong> untuk <strong class="text-white">1.000+ peserta</strong>. Siapa yang akan melesat pertama ke garis finis?
             </p>
-
-
-
 
             <div class="mt-6 flex flex-wrap justify-center lg:justify-start gap-2.5 sm:gap-3 text-xs sm:text-sm">
               <div class="flex items-center gap-2 bg-white/5 border border-white/10 rounded-xl px-3.5 py-2">
@@ -268,11 +240,6 @@
           <div class="lg:col-span-6">
             <div class="relative rounded-3xl border border-white/15 bg-black/90 p-4 sm:p-6 shadow-2xl overflow-hidden">
               <div class="absolute inset-0 bg-[radial-gradient(circle_at_60%_45%,rgba(228,5,33,0.22),transparent_62%)] pointer-events-none"></div>
-
-
-
-
-
 
               <div class="relative z-10 flex items-center justify-between gap-2 mb-2">
                 <div>
@@ -369,8 +336,6 @@
 
             <div id="raceLanesContainer" class="space-y-2.5"></div>
 
-
-
             <div class="mt-6 flex flex-col sm:flex-row items-center gap-3">
               <button id="btnStartRace" onclick="startRace()" class="w-full py-4 px-8 rounded-2xl bg-gradient-to-r from-honda-red to-red-600 hover:from-red-500 hover:to-honda-darkRed text-white font-sport font-bold text-2xl tracking-widest uppercase shadow-glow-red transition transform hover:scale-[1.01] active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-3">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -390,37 +355,6 @@
                 Daftar Peserta (A–Z)
               </h3>
               <span id="userPageInfo" class="text-[11px] text-zinc-400 font-medium"></span>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
             </div>
 
             <input
@@ -466,7 +400,6 @@
           <p class="text-sm text-zinc-400">Daftar terurut abjad (A–Z) otomatis & dioptimalkan untuk 1.000+ peserta.</p>
         </div>
 
-
         <button onclick="openUserTab()" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white text-sm font-semibold transition flex items-center gap-2 self-start sm:self-center">
           <span>Buka Layar User (Tab Baru)</span>
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -495,7 +428,6 @@
                 <div>
                   <p class="font-semibold text-white text-base">Aktifkan Pemenang Pilihan</p>
                   <p class="text-xs text-zinc-400 mt-0.5">ON = Pemenang pilihan masuk lintasan & menang | OFF = Acak murni</p>
-
                 </div>
                 <div class="relative inline-flex items-center shrink-0">
                   <input type="checkbox" id="toggleForceWinner" class="sr-only toggle-checkbox" onchange="onToggleForceChange()" />
@@ -586,7 +518,6 @@
               <span id="adminParticipantCount" class="px-3 py-1 rounded-full bg-honda-red/15 border border-honda-red/30 text-red-400 text-xs font-bold">
                 0 Peserta
               </span>
-
             </div>
 
             <form onsubmit="addParticipant(event)" class="flex flex-col sm:flex-row gap-2.5 mb-4">
@@ -1062,19 +993,6 @@
         } else {
           viewTrack.classList.add('hidden');
           viewHero.classList.remove('hidden');
-
-
-
-
-
-
-
-
-
-
-
-
-
         }
       }
       syncUI();
@@ -1140,9 +1058,6 @@
     function renderRaceLanes() {
       const container = document.getElementById('raceLanesContainer');
       if (!container) return;
-
-
-
 
       if (contenders.length === 0) {
         container.innerHTML = `<div class="p-8 text-center text-sm text-zinc-400 rounded-2xl bg-carbon-950 border border-white/10">Belum ada peserta untuk balapan.</div>`;
@@ -1237,9 +1152,6 @@
       const startTime = performance.now();
       const baseSpeeds = contenders.map(() => 0.72 + Math.random() * 0.22);
 
-
-
-
       function step(now) {
         const elapsed = now - startTime;
         const t = Math.min(1, elapsed / duration);
@@ -1257,25 +1169,14 @@
 
         if (t >= 0.94) {
           laneProgress[winnerLaneIdx] = 100;
-
-
-
         }
 
         let currentLeader = 0;
         for (let i = 1; i < laneProgress.length; i++) {
           if (laneProgress[i] > laneProgress[currentLeader]) currentLeader = i;
-
-
-
-
-
         }
 
         updateRaceVisuals(currentLeader);
-
-
-
 
         if (t < 1) {
           requestAnimationFrame(step);
